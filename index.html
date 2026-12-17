@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cogwild: Clockwork Creature Arena</title>
+  <meta name="description" content="Buy clockwork creatures, kit them out with gadgets, and send them into arena battles. Plays in the browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section id="screen-title" class="screen"></section>
+    <section id="screen-shop" class="screen hidden"></section>
+    <section id="screen-versus" class="screen hidden"></section>
+    <section id="screen-help" class="screen hidden"></section>
+    <section id="screen-battle" class="screen hidden">
+      <div class="arena-wrap" id="arena-wrap">
+        <canvas id="arena" width="960" height="600" aria-label="Battle arena"></canvas>
+        <div id="touchpad" class="hidden">
+          <div class="stick"><div class="knob"></div></div>
+          <div class="tbtns">
+            <div class="tbtn b">2</div>
+            <div class="tbtn a">1</div>
+          </div>
+        </div>
+        <button id="pause-btn" class="pause-btn" aria-label="Pause">II</button>
+        <div id="overlay" class="overlay hidden"></div>
+      </div>
+    </section>
+    <div id="toast" class="toast hidden" role="status"></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
